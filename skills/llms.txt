@@ -11,3 +11,4 @@ output-skill: Prevents AI from being lazy, skipping code blocks, or using placeh
 minimalist-skill: Enforces clean, editorial-style interfaces (Notion/Linear style) with strict monochrome palettes.
 brutalist-skill: Raw mechanical interfaces, Swiss typography, extreme scale contrast. (Beta)
 stitch-skill: Google Stitch-compatible semantic design rules for premium AI UI generation.
+reverse-engineer-anything: Third-party (morluto/rea, MIT). Reverse engineer apps, binaries, Electron/JS bundles and websites with the REA MCP server to see how a feature works, then rebuild it. Requires `npx rea-agents setup`.

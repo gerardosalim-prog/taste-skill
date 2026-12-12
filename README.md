@@ -106,6 +106,7 @@ The `Install name` column is the exact value you pass to `--skill`.
 | **minimalist-skill** | `minimalist-ui` | Editorial product UI (Notion/Linear vibes), restrained palette, crisp structure. |
 | **brutalist-skill** | `industrial-brutalist-ui` | Hard mechanical language: Swiss type, sharp contrast, experimental layout. |
 | **stitch-skill** | `stitch-design-taste` | Google Stitch-compatible rules, including optional `DESIGN.md` export format. |
+| **reverse-engineer-anything** | `reverse-engineer-anything` | Third-party, vendored from [morluto/rea](https://github.com/morluto/rea) (MIT). Inspect a shipped app, binary or website to see how a feature works, then rebuild it. Needs the REA server: `npx rea-agents setup`. |
 
 ### Image generation skills
 
@@ -126,6 +127,7 @@ These produce design images only (no code). Use with ChatGPT Images, Codex image
 - Use **redesign-skill** to improve an existing codebase instead of greenfield styling. 
 - Add **soft-skill**, **minimalist-skill**, or **brutalist-skill** when the visual direction is already chosen. 
 - Add **output-skill** if the agent keeps truncating output. 
+- Use **reverse-engineer-anything** to study how an existing app or site implements a feature before rebuilding it (requires REA installed). 
 - Use **imagegen-frontend-web**, **imagegen-frontend-mobile**, or **brandkit** when the deliverable is **images** (comps, flows, identity boards), then pass results to your coding agent.
 
 ### Image-first tip
